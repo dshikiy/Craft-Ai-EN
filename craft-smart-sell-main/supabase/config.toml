@@ -1,0 +1,4 @@
+project_id = "wwvlxxeuqketzdvyvzam"
+
+[functions.generate-product-description]
+verify_jwt = true
